@@ -1,0 +1,47 @@
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+
+# Editor Temporary Files
+.vscode/*temp*
+.vscode/*cache*
+*.swp
+*.swo
+*~
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# IDE Caches
+.vscode/settings.json
+.vscode/extensions.json
+
+# Large Binary Files (should be in Google Drive)
+*.pdf
+*.mp4
+*.mp3
+*.wav
+*.zip
+*.7z
+
+# Do NOT commit raw source materials
+# Keep Google Drive as the library
+
+# Temporary Notes
+_temp/
+_draft/
+.scratch/
+
+# Node/Python if ever needed
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Never commit secrets
+.env
+.env.local
+api-keys.txt
